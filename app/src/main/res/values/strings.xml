@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Family Guard</string>
+    <string name="tagline">Screen-time limits, reels control, location SOS and parent monitoring — all on this phone.</string>
+
+    <!-- Parent tools (home card) -->
+    <string name="parent_tools">Parent tools</string>
+    <string name="parent_tools_hint">Send an SOS, set the parent number, and view call/SMS logs.</string>
+    <string name="sos_button">🆘 Send SOS to parent</string>
+    <string name="open_parent_tools">Open parent tools</string>
+    <string name="pin_to_open_parent">Parent PIN needed to open parent tools</string>
+
+    <!-- Parent screen -->
+    <string name="sos_section">Parent number &amp; location</string>
+    <string name="sos_section_hint">SOS and location updates are texted to this number as a Google Maps link.</string>
+    <string name="hint_parent_phone">Parent phone number (with country code, e.g. +91…)</string>
+    <string name="hint_loc_every">Auto-send location every (minutes)</string>
+    <string name="helper_loc_every">0 = off. Works best while the phone is in use. The SOS button always works.</string>
+    <string name="err_phone">Enter a valid phone number</string>
+    <string name="err_loc_every">Enter 0 to 1440</string>
+    <string name="monitor_section">Monitor (parent only)</string>
+    <string name="call_log">Call log</string>
+    <string name="sms_log">SMS log</string>
+    <string name="content_filter">Block unsafe websites</string>
+
+    <!-- SOS messages -->
+    <string name="sos_prefix">SOS from Family Guard phone. Current location:</string>
+    <string name="loc_update_prefix">Family Guard location update:</string>
+    <string name="sos_sending">Getting location and sending…</string>
+    <string name="sos_sent">Location sent to parent.</string>
+    <string name="sos_set_number_first">Set the parent number first.</string>
+    <string name="sos_no_number">No parent number set. Add one in Parent tools.</string>
+    <string name="sos_need_location">Location permission is needed to send the location.</string>
+    <string name="sos_need_sms">SMS permission is needed to send the location.</string>
+    <string name="sos_no_fix">Couldn\'t get a location. Make sure GPS/location is on, then try again.</string>
+    <string name="sos_sms_failed">Couldn\'t send the SMS. Check the number and SIM.</string>
+
+    <!-- Logs -->
+    <string name="log_denied">Permission not granted, so this log can\'t be shown.</string>
+    <string name="log_error">Couldn\'t read this log on this phone.</string>
+    <string name="log_empty">Nothing to show yet.</string>
+    <string name="call_in">Incoming</string>
+    <string name="call_out">Outgoing</string>
+    <string name="call_missed">Missed</string>
+    <string name="call_rejected">Rejected</string>
+    <string name="sms_sent">Sent</string>
+    <string name="sms_recv">Received</string>
+
+    <!-- Content filter -->
+    <string name="filter_intro">Android can block adult and unsafe websites across the whole phone — in every browser and app — using a free family DNS. No extra app, nothing to keep running, and a child can\'t easily turn it off.</string>
+    <string name="filter_opt1">Cloudflare Family (recommended)</string>
+    <string name="filter_opt2">CleanBrowsing Family</string>
+    <string name="filter_steps">Steps: tap the button below → choose \"Private DNS provider hostname\" → paste one address above → Save. That\'s it.</string>
+    <string name="open_dns_settings">Open Private DNS settings</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied: %1$s</string>
+
+    <!-- Setup -->
+    <string name="status_on">Protection is ON</string>
+    <string name="status_off">Protection is OFF</string>
+    <string name="status_on_hint">Time in the selected apps is being counted.</string>
+    <string name="status_off_hint">Allow the two permissions below, then switch protection on.</string>
+    <string name="protection_switch">Protection</string>
+    <string name="perm_usage_ok">✓ Usage access allowed</string>
+    <string name="perm_usage_ask">1. Allow Usage access (required)</string>
+    <string name="perm_overlay_ok">✓ Display over other apps allowed</string>
+    <string name="perm_overlay_ask">2. Allow Display over other apps (required)</string>
+    <string name="perm_notif_ok">✓ Notifications allowed</string>
+    <string name="perm_notif_ask">3. Allow notifications (recommended)</string>
+    <string name="perm_battery_ok">✓ Battery: unrestricted</string>
+    <string name="perm_battery_ask">4. Allow running in background (recommended)</string>
+    <string name="need_perms">Allow Usage access and Display over other apps first.</string>
+    <string name="usage_title">Usage access</string>
+    <string name="usage_body">ReelStop uses Usage access only to see WHICH app is open (for example Instagram or YouTube) and for how long, so it can apply your limit.\n\nIt cannot see what you watch, read messages or collect any data. Everything stays on this phone.\n\nOn the next screen, tap ReelStop and turn on \"Permit usage access\".</string>
+    <string name="overlay_body_hint">On the next screen, turn on \"Allow display over other apps\" for ReelStop. It is used to show the lock screen when your limit is reached.</string>
+    <string name="continue_">Continue</string>
+    <string name="not_now">Not now</string>
+    <string name="pin_to_turn_off">Parent PIN needed to turn protection off</string>
+
+    <!-- Today -->
+    <string name="used_session">Used this session</string>
+    <string name="progress_reels">≈ %1$d / %2$d reels</string>
+    <string name="progress_min">%1$d / %2$d min</string>
+    <string name="limit_reels">about %1$d reels</string>
+    <string name="limit_min">%1$d minutes</string>
+    <string name="estimate_fmt">Viewing time: %1$s (≈ %2$d reels at %3$d s each)</string>
+    <string name="blocked_until">On a break – unlocks %1$s</string>
+    <string name="no_reels_yet">Nothing used today.</string>
+    <string name="today_total">Today in total: %1$s</string>
+    <string name="reset_counter">Reset counter</string>
+    <string name="reset_title">Reset counter?</string>
+    <string name="reset_body">This sets the session count to 0 and ends any break.</string>
+    <string name="reset">Reset</string>
+    <string name="reset_done">Counter reset. Break ended.</string>
+
+    <!-- Settings -->
+    <string name="settings">Settings</string>
+    <string name="limit_by">Limit by</string>
+    <string name="by_reels">Number of reels</string>
+    <string name="by_minutes">Minutes</string>
+    <string name="hint_limit_reels">Reel limit</string>
+    <string name="hint_limit_min">Time limit (minutes)</string>
+    <string name="hint_sec_per_reel">Seconds per reel</string>
+    <string name="helper_sec_per_reel">Reels are estimated from viewing time. 20 s is typical; lower it if you scroll fast.</string>
+    <string name="hint_break">Break length (minutes)</string>
+    <string name="helper_break">0 = blocked for the rest of the day. After the break the counter starts again.</string>
+    <string name="strict_mode">Strict mode – no reset or changes during a break</string>
+    <string name="apps_to_watch">Apps to limit</string>
+    <string name="save">Save settings</string>
+    <string name="saved">Saved</string>
+    <string name="err_limit">Enter 1 to 500</string>
+    <string name="err_sec">Enter 5 to 120</string>
+    <string name="err_break">Enter 0 to 1440</string>
+    <string name="strict_locked">Strict mode is on. Settings unlock when the break ends.</string>
+    <string name="privacy_note">ReelStop works fully offline. It only sees which app is open, never what is on screen, and does not collect or share any data. Note: all time in a selected app counts (e.g. the whole YouTube app, not only Shorts).</string>
+
+    <!-- Service -->
+    <string name="channel_name">Protection status</string>
+    <string name="notif_title">ReelStop is protecting</string>
+    <string name="notif_used">Used: %1$s</string>
+    <string name="notif_blocked">On a break – unlocks %1$s</string>
+    <string name="warn_almost">ReelStop: about 1 minute left</string>
+
+    <!-- Lock screen -->
+    <string name="overlay_title">Limit reached</string>
+    <string name="overlay_body">You\'ve used your limit of %1$s. Take a break – it unlocks %2$s.</string>
+    <string name="overlay_ok">OK</string>
+    <string name="overlay_parent">Only a parent can unlock it early with the parent PIN.</string>
+    <string name="at_time">at %1$s</string>
+    <string name="tomorrow_at">tomorrow at %1$s</string>
+
+    <!-- Parent PIN -->
+    <string name="parent_lock">Parent lock</string>
+    <string name="pin_status_on">Parent PIN is set. It is needed to end a break, change settings, turn protection off, or change/remove the PIN.</string>
+    <string name="pin_status_off">Set a parent PIN so children can\'t end a break, raise the limit or switch protection off.</string>
+    <string name="set_pin">Set parent PIN</string>
+    <string name="change_pin">Change PIN</string>
+    <string name="remove_pin">Remove PIN</string>
+    <string name="new_pin_title">Set parent PIN</string>
+    <string name="hint_new_pin">New PIN (4–8 digits)</string>
+    <string name="hint_confirm_pin">Confirm PIN</string>
+    <string name="hint_parent_pin">Parent PIN</string>
+    <string name="enter_current_pin">Enter current parent PIN</string>
+    <string name="pin_to_reset">Parent PIN needed to end the break</string>
+    <string name="pin_to_save">Parent PIN needed to change settings</string>
+    <string name="unlock">Unlock</string>
+    <string name="set">Set</string>
+    <string name="pin_wrong">Wrong PIN</string>
+    <string name="pin_too_short">Use 4 to 8 digits</string>
+    <string name="pin_mismatch">PINs don\'t match</string>
+    <string name="pin_saved">Parent PIN saved</string>
+    <string name="pin_removed">Parent PIN removed</string>
+    <string name="pin_locked_out">Too many wrong tries. Try again %1$s.</string>
+    <string name="reset_with_pin">End break (parent PIN)</string>
+</resources>

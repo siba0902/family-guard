@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Placeholder shield inside the adaptive-icon safe zone. Replace with your own logo. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,30 L72,37 L72,53 C72,64 64,72 54,77 C44,72 36,64 36,53 L36,37 Z" />
+    <path
+        android:fillColor="#2E7D55"
+        android:pathData="M47.5,52.5 l4.2,4.2 l9,-9.2 l2.6,2.6 l-11.6,11.8 l-6.8,-6.8 Z" />
+</vector>
